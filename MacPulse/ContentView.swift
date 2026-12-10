@@ -1,10 +1,3 @@
-//
-//  ContentView.swift
-//  MacPulse
-//
-//  Created by Arijus Zabieliauskas on 10/12/2026.
-//
-
 import SwiftUI
 
 struct ContentView: View {
